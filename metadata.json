@@ -1,0 +1,5 @@
+{
+  "name": "FitTrack Pro (Russian)",
+  "description": "A comprehensive fitness tracking SPA with workouts, calorie counting, statistics, and notes. Features a dark-mode UI, local persistence, and Russian localization.",
+  "requestFramePermissions": []
+}
